@@ -70,7 +70,7 @@ This repository is more than just a typical landing page. It operates as a full-
 Because this portfolio utilizes an independent backend for real-time WebSocket capabilities, you need to instantiate two separate terminal processes.
 
 ### 1. Start the Socket.IO Chat Server (Backend)
-Open your first terminal window, navigate into the hidden server directory, and start the node service:
+Open your first terminal window, navigate into the chat-server directory, and start the node service:
 ```bash
 cd chat-server
 npm install
